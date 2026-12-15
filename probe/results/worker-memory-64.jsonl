@@ -1,0 +1,9 @@
+{"version":"workerd 2026-12-11\nv8 16.0.141.12","node":"v24.14.0","count":64,"group":8,"ticks":100,"waitMs":1000}
+{"mode":"direct","n":500,"p50ms":0.30430799999976443,"p95ms":0.48240900000007514}
+{"mode":"cached","n":500,"p50ms":0.361020999999937,"p95ms":0.5827740000000858}
+{"mode":"fresh","n":500,"p50ms":3.590302999999949,"p95ms":4.556868000000009}
+{"mode":"inside","base":{"rssKiB":63764,"pssKiB":61336,"privateKiB":61236,"cpuTicks":13},"waiting":{"rssKiB":190124,"pssKiB":187696,"privateKiB":187596,"cpuTicks":38},"extraMiB":123.3984375,"endMiB":123.3984375,"waitCpuMs":0,"verified":64}
+{"mode":"parent","base":{"rssKiB":63452,"pssKiB":61031,"privateKiB":60940,"cpuTicks":13},"waiting":{"rssKiB":189236,"pssKiB":186815,"privateKiB":186724,"cpuTicks":38},"extraMiB":122.8359375,"endMiB":122.8359375,"waitCpuMs":0,"verified":64}
+{"mode":"split","base":{"rssKiB":65144,"pssKiB":62740,"privateKiB":62656,"cpuTicks":13},"waiting":{"rssKiB":84152,"pssKiB":81748,"privateKiB":81664,"cpuTicks":39},"extraMiB":18.5625,"endMiB":18.5625,"waitCpuMs":0,"verified":64}
+{"mode":"returned","base":{"rssKiB":64696,"pssKiB":62267,"privateKiB":62168,"cpuTicks":13},"waiting":{"rssKiB":74548,"pssKiB":72122,"privateKiB":72020,"cpuTicks":37},"extraMiB":9.62109375,"endMiB":9.62109375,"waitCpuMs":0,"verified":64}
+{"mode":"reuse","base":{"rssKiB":62096,"pssKiB":59682,"privateKiB":59588,"cpuTicks":13},"waiting":{"rssKiB":72184,"pssKiB":69770,"privateKiB":69676,"cpuTicks":16},"extraMiB":9.8515625,"endMiB":9.8515625,"waitCpuMs":0,"verified":64}

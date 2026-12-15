@@ -1,0 +1,2 @@
+{"package": "immer", "inputTsFiles": 17, "testFiles": 1, "jsOutputs": 17, "declarations": 17, "linearMiB": 113.75, "test": {"result": [2, 7, true, true], "bindings": []}}
+{"package": "@tanstack/table-core", "inputTsFiles": 37, "testFiles": 1, "jsOutputs": 38, "declarations": 38, "linearMiB": 128.25, "test": {"result": [2, 8, false], "bindings": []}}

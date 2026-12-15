@@ -1,0 +1,12 @@
+{
+  "name": "isolate-compiler-probe",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@cloudflare/workerd-linux-64": "1.20261211.1",
+    "@tanstack/table-core": "8.21.3",
+    "@tsrs/linux-x64-gnu": "7.1.0-rc.4",
+    "@tsrs/wasm": "7.1.0-rc.4",
+    "immer": "11.2.14"
+  }
+}

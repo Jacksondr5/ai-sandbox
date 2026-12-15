@@ -1,0 +1,11 @@
+{
+  "name": "reviewer-tools-probe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "python3 exercise.py"
+  },
+  "devDependencies": {
+    "@cloudflare/workerd-linux-64": "1.20261211.1"
+  }
+}

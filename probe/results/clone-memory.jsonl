@@ -1,0 +1,6 @@
+{"snapshotMs": 230.5171869811602, "allocatedMiB": 128.0}
+{"clones": 64, "totalKiB": {"Rss": 1139356, "Pss": 125040, "Private_Clean": 0, "Private_Dirty": 108720}}
+{"snapshotMs": 239.11596596008167, "allocatedMiB": 128.0}
+{"clones": 64, "totalKiB": {"Rss": 1130380, "Pss": 125568, "Private_Clean": 0, "Private_Dirty": 109376}}
+{"snapshotMs": 242.1931290300563, "allocatedMiB": 128.0}
+{"clones": 64, "totalKiB": {"Rss": 1153620, "Pss": 126792, "Private_Clean": 0, "Private_Dirty": 110280}}

@@ -1,0 +1,26 @@
+{"version":"workerd 2026-12-11\nv8 16.0.141.12","node":"v24.14.0","count":256,"group":8,"ticks":100,"waitMs":1000}
+{"mode":"direct","n":500,"p50ms":0.3061240000001817,"p95ms":0.4097709999998642}
+{"mode":"cached","n":500,"p50ms":0.35697000000004664,"p95ms":0.5064350000000104}
+{"mode":"fresh","n":500,"p50ms":3.5604799999998704,"p95ms":4.289925000000039}
+{"mode":"inside","base":{"rssKiB":64332,"pssKiB":61909,"privateKiB":61804,"cpuTicks":14},"waiting":{"rssKiB":572448,"pssKiB":570006,"privateKiB":569900,"cpuTicks":115},"extraMiB":496.20703125,"endMiB":496.21484375,"waitCpuMs":0,"verified":256}
+{"mode":"parent","base":{"rssKiB":61776,"pssKiB":59361,"privateKiB":59268,"cpuTicks":15},"waiting":{"rssKiB":571932,"pssKiB":569517,"privateKiB":569424,"cpuTicks":118},"extraMiB":498.19921875,"endMiB":498.19921875,"waitCpuMs":0,"verified":256}
+{"mode":"split","base":{"rssKiB":63208,"pssKiB":60806,"privateKiB":60720,"cpuTicks":12},"waiting":{"rssKiB":106724,"pssKiB":104322,"privateKiB":104236,"cpuTicks":121},"extraMiB":42.49609375,"endMiB":42.49609375,"waitCpuMs":0,"verified":256}
+{"mode":"returned","base":{"rssKiB":63696,"pssKiB":61242,"privateKiB":61144,"cpuTicks":13},"waiting":{"rssKiB":78868,"pssKiB":76414,"privateKiB":76316,"cpuTicks":110},"extraMiB":14.81640625,"endMiB":14.81640625,"waitCpuMs":0,"verified":256}
+{"mode":"reuse","base":{"rssKiB":67336,"pssKiB":64888,"privateKiB":64784,"cpuTicks":15},"waiting":{"rssKiB":94716,"pssKiB":92233,"privateKiB":92128,"cpuTicks":27},"extraMiB":26.73828125,"endMiB":26.7421875,"waitCpuMs":0,"verified":256}
+{"mode":"direct","n":500,"p50ms":0.31527400000049965,"p95ms":0.6263569999937317}
+{"mode":"cached","n":500,"p50ms":0.3620690000025206,"p95ms":0.7378959999987273}
+{"mode":"fresh","n":500,"p50ms":3.8303559999985737,"p95ms":6.565845000004629}
+{"mode":"parent","base":{"rssKiB":63396,"pssKiB":60990,"privateKiB":60908,"cpuTicks":13},"waiting":{"rssKiB":573980,"pssKiB":571577,"privateKiB":571492,"cpuTicks":114},"extraMiB":498.6171875,"endMiB":498.6171875,"waitCpuMs":0,"verified":256}
+{"mode":"split","base":{"rssKiB":65372,"pssKiB":62968,"privateKiB":62884,"cpuTicks":15},"waiting":{"rssKiB":107344,"pssKiB":104924,"privateKiB":104840,"cpuTicks":124},"extraMiB":40.98828125,"endMiB":40.98828125,"waitCpuMs":0,"verified":256}
+{"mode":"returned","base":{"rssKiB":62684,"pssKiB":60236,"privateKiB":60136,"cpuTicks":13},"waiting":{"rssKiB":75544,"pssKiB":73057,"privateKiB":72956,"cpuTicks":111},"extraMiB":12.55859375,"endMiB":12.55859375,"waitCpuMs":0,"verified":256}
+{"mode":"reuse","base":{"rssKiB":64280,"pssKiB":61838,"privateKiB":61752,"cpuTicks":13},"waiting":{"rssKiB":92200,"pssKiB":89758,"privateKiB":89672,"cpuTicks":23},"extraMiB":27.265625,"endMiB":27.3046875,"waitCpuMs":0,"verified":256}
+{"mode":"inside","base":{"rssKiB":63116,"pssKiB":60714,"privateKiB":60632,"cpuTicks":13},"waiting":{"rssKiB":571860,"pssKiB":569454,"privateKiB":569372,"cpuTicks":110},"extraMiB":496.8203125,"endMiB":496.828125,"waitCpuMs":0,"verified":256}
+{"version":"workerd 2026-12-11\nv8 16.0.141.12","node":"v24.14.0","count":256,"group":8,"ticks":100,"waitMs":1000}
+{"mode":"direct","n":500,"p50ms":0.30507599999998547,"p95ms":0.41375199999998813}
+{"mode":"cached","n":500,"p50ms":0.3603219999999965,"p95ms":0.5155849999998736}
+{"mode":"fresh","n":500,"p50ms":3.5744489999999587,"p95ms":4.219454000000042}
+{"mode":"inside","base":{"rssKiB":62604,"pssKiB":60201,"privateKiB":60116,"cpuTicks":13},"waiting":{"rssKiB":571324,"pssKiB":568921,"privateKiB":568836,"cpuTicks":112},"extraMiB":496.796875,"endMiB":496.8046875,"waitCpuMs":0,"verified":256}
+{"mode":"parent","base":{"rssKiB":64452,"pssKiB":62049,"privateKiB":61964,"cpuTicks":13},"waiting":{"rssKiB":574704,"pssKiB":572301,"privateKiB":572216,"cpuTicks":114},"extraMiB":498.29296875,"endMiB":498.29296875,"waitCpuMs":0,"verified":256}
+{"mode":"split","base":{"rssKiB":63852,"pssKiB":61441,"privateKiB":61340,"cpuTicks":15},"waiting":{"rssKiB":107976,"pssKiB":105478,"privateKiB":105372,"cpuTicks":120},"extraMiB":43.08984375,"endMiB":43.08984375,"waitCpuMs":0,"verified":256}
+{"mode":"returned","base":{"rssKiB":64612,"pssKiB":62192,"privateKiB":62084,"cpuTicks":13},"waiting":{"rssKiB":79508,"pssKiB":77002,"privateKiB":76888,"cpuTicks":109},"extraMiB":14.546875,"endMiB":14.546875,"waitCpuMs":0,"verified":256}
+{"mode":"reuse","base":{"rssKiB":62720,"pssKiB":60273,"privateKiB":60168,"cpuTicks":13},"waiting":{"rssKiB":90648,"pssKiB":88170,"privateKiB":88064,"cpuTicks":24},"extraMiB":27.2734375,"endMiB":27.3046875,"waitCpuMs":0,"verified":256}
